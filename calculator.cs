@@ -5,7 +5,19 @@ class calculator
         int a=10;
         int b =6;
 
-        console.writeline("Hasil Penambahan: {0} + {1} = {2}", a,b);
-        console.writeline("kaaalkulatorrr");
+        Console.Writeline("Hasil Penambahan: {0} + {1} = {2}", a,b, Penambahan(a,b));
+        Console.Writeline("Hasil Pengurangan: {0} + {1} = {2}", a,b, Pengurangan(a,b));
+
+        console.writeline("\nTekan sembarang key untuk keluar");
+        console.readkey();
+    }
+
+    static int Penambahan(int a,int b)
+    {
+        return a+b;
+    }
+    static int Pengurangan(int a,int b)
+    {
+        return a-b;
     }
 }
